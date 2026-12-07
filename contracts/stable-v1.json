@@ -80,11 +80,11 @@
   "artifacts": [
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "sha256:05feec27fd3dab1756d51a2c0721121b438a01b269cf8f411908c1e0ad8db403"
+      "sha256": "sha256:c1c83af33bcdf09a54477d76a1c579bb9578c825d4324f0899bb8e2aaf134e71"
     },
     {
       "path": ".github/workflows/release.yml",
-      "sha256": "sha256:45cea839c562e9c1e618ca1d2b88692e6c1e9301d25ae8808690c042336e813f"
+      "sha256": "sha256:15c80bc5ceab44a9122923c3aa9fee3dfc4da4ac4942dab8b06018247480f435"
     },
     {
       "path": "Containerfile",
