@@ -242,7 +242,7 @@ mod tests {
         assert_eq!(defaulted.get_keepalives_retries(), Some(3));
 
         let mut stricter = connection_config(
-            "host=localhost sslmode=disable tcp_user_timeout=4 keepalives_idle=4 keepalives_interval=2 keepalives_retries=2",
+            "host=localhost sslmode=disable tcp_user_timeout=4000 keepalives_idle=4 keepalives_interval=2 keepalives_retries=2",
             None,
         )
         .expect("bounded connection config");
@@ -259,7 +259,7 @@ mod tests {
         assert_eq!(stricter.get_keepalives_retries(), Some(2));
 
         for conninfo in [
-            "host=localhost sslmode=disable tcp_user_timeout=11",
+            "host=localhost sslmode=disable tcp_user_timeout=11000",
             "host=localhost sslmode=disable keepalives=0",
         ] {
             let mut invalid =
