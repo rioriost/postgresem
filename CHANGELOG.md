@@ -11,7 +11,9 @@
   CMake and a C++ compiler for that backend. Non-numeric time claims remain
   rejected, and the JWK authentication contract is unchanged.
 - Upgrade the pinned Wren and MetricFlow reference environments from
-  `urllib3` 2.7.0 to 2.8.0. These locks are outside the gateway runtime.
+  `urllib3` 2.7.0 to 2.8.0, `certifi` 2026.7.22 to 2026.11.20, `pyasn1` 0.6.4
+  to 0.6.5, `msgpack` 1.2.1 to 1.2.4, and `opentelemetry-api` 1.44.0 to
+  1.46.1. These locks are outside the gateway runtime.
 
 ### Changed
 
