@@ -84,7 +84,7 @@
     },
     {
       "path": ".github/workflows/release.yml",
-      "sha256": "sha256:15c80bc5ceab44a9122923c3aa9fee3dfc4da4ac4942dab8b06018247480f435"
+      "sha256": "sha256:23c42ee840dca9dd83758aafdd47e3e26d7266dbd0daebad4d373d862c2d10bc"
     },
     {
       "path": "Containerfile",
